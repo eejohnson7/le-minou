@@ -102,20 +102,20 @@ export default function Services() {
                 key={rate.label}
                 sx={{
                   display: "grid",
-                  gridTemplateColumns: "2.5rem minmax(0, 1fr) auto",
+                  gridTemplateColumns: { xs: "minmax(0, 1fr) max-content", sm: "2.5rem minmax(0, 1fr) auto" },
                   alignItems: "baseline",
                   gap: { xs: 1, sm: 2 },
                   borderTop: "1px solid var(--plum-line)",
                   py: { xs: 2.5, sm: 3 }
                 }}
               >
-                <Typography aria-hidden="true" sx={{ color: "var(--plum)", fontFamily: "monospace", fontSize: "0.7rem", fontWeight: 700 }}>
+                <Typography aria-hidden="true" sx={{ display: { xs: "none", sm: "block" }, color: "var(--plum)", fontFamily: "monospace", fontSize: "0.7rem", fontWeight: 700 }}>
                   {String(index + 1).padStart(2, "0")}
                 </Typography>
-                <Typography sx={{ color: "var(--ink)", fontFamily: "var(--font-display)", fontSize: { xs: "1.25rem", sm: "1.55rem" }, fontWeight: 700 }}>
+                <Typography sx={{ color: "var(--ink)", fontFamily: "var(--font-display)", fontSize: { xs: "1.05rem", sm: "1.55rem" }, fontWeight: 700, whiteSpace: "nowrap" }}>
                   {rate.label}
                 </Typography>
-                <Typography sx={{ color: "var(--ink)", fontSize: { xs: "0.9rem", sm: "1rem" }, fontWeight: 700, textAlign: "right" }}>
+                <Typography sx={{ color: "var(--ink)", fontSize: { xs: "0.9rem", sm: "1rem" }, fontWeight: 700, textAlign: "right", whiteSpace: "nowrap" }}>
                   {rate.price}
                 </Typography>
               </Box>
