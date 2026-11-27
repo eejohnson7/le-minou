@@ -1,5 +1,6 @@
 import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
+import { formatServicePrice } from "../../data/services";
 
 export default function ServiceDetail({ service, index = 0 }) {
   return (
@@ -73,18 +74,15 @@ export default function ServiceDetail({ service, index = 0 }) {
               key={priceSource?.label ?? label}
               sx={{
                 display: "flex",
-                justifyContent: "space-between",
+                justifyContent: { xs: "flex-start", md: "flex-end" },
                 alignItems: "baseline",
                 gap: 2,
                 borderTop: "1px solid var(--plum-line-soft)",
                 py: 1.15
               }}
             >
-              <Typography sx={{ color: "var(--muted-ink)", fontSize: "0.86rem" }}>
-                {label}
-              </Typography>
-              <Typography sx={{ color: "var(--ink)", fontSize: "0.9rem", fontWeight: 700, textAlign: "right" }}>
-                {priceSource?.price}
+              <Typography sx={{ color: "var(--ink)", fontSize: "1rem", fontWeight: 700, textAlign: "right", whiteSpace: "nowrap" }}>
+                {formatServicePrice(priceSource)}
               </Typography>
             </Box>
           ))}

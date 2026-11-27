@@ -1,6 +1,6 @@
 import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
-import { ADDITIONAL_RATES, HOMEPAGE_SERVICES } from "../../data/services";
+import { ADDITIONAL_PET_NOTE, ADDITIONAL_RATES, HOMEPAGE_SERVICES } from "../../data/services";
 import Section from "../layout/Section";
 import SectionHeading from "../layout/SectionHeading";
 import ServiceRow from "./ServiceRow";
@@ -28,6 +28,9 @@ export default function ServicesSection() {
             </Typography>
           ))}
         </Box>
+        <Typography sx={{ mt: 1.5, color: "var(--muted-ink)", fontSize: "0.85rem" }}>
+          {ADDITIONAL_PET_NOTE}
+        </Typography>
       </Box>
     </Section>
   );

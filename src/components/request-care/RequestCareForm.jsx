@@ -14,7 +14,7 @@ import Radio from "@mui/material/Radio";
 import RadioGroup from "@mui/material/RadioGroup";
 import TextField from "@mui/material/TextField";
 import Typography from "@mui/material/Typography";
-import { servicesForPetType } from "../../data/services";
+import { formatServicePrice, PUPPY_PRICES, servicesForPetType } from "../../data/services";
 import { useCreateCareInquiry } from "../../hooks/useCreateCareInquiry";
 import {
   CARE_INQUIRY_LIMITS,
@@ -272,6 +272,11 @@ export default function RequestCareForm({ onSuccess }) {
                 />
               ))}
             </FormGroup>
+            {(values.petType === "dog" || values.petType === "both") && (
+              <Typography sx={{ color: "var(--muted-ink)", fontSize: "0.85rem", lineHeight: 1.65, mt: 1.5 }}>
+                Puppy care: {PUPPY_PRICES.map(formatServicePrice).join(" or ")}. Please mention your puppy’s age in the notes.
+              </Typography>
+            )}
             {errors.services && <FormHelperText id="services-error">{errors.services}</FormHelperText>}
           </FormControl>
 

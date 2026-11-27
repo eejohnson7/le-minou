@@ -4,7 +4,7 @@ import ServiceDetail from "../components/services/ServiceDetail";
 import CtaLink from "../components/layout/CtaLink";
 import PageContainer from "../components/layout/PageContainer";
 import Section from "../components/layout/Section";
-import { ADDITIONAL_RATES, SERVICE_DETAILS } from "../data/services";
+import { ADDITIONAL_PET_NOTE, ADDITIONAL_RATES, SERVICE_DETAILS } from "../data/services";
 
 export default function Services() {
   return (
@@ -91,7 +91,7 @@ export default function Services() {
               Additional rates.
             </Typography>
             <Typography sx={{ color: "var(--muted-ink)", lineHeight: 1.75, maxWidth: 430 }}>
-              Extra-pet fees apply to each additional pet. The holiday fee applies once per appointment on designated holidays.
+              {ADDITIONAL_PET_NOTE} The 60-minute upgrade and holiday fee each apply once per visit.
             </Typography>
           </Box>
 

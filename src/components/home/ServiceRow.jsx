@@ -64,12 +64,9 @@ export default function ServiceRow({ number, title, description, prices }) {
           {prices.map((price) => (
             <Box
               key={`${price.label}-${price.value}`}
-              sx={{ display: "flex", justifyContent: "space-between", gap: 2 }}
+              sx={{ display: "flex", justifyContent: { xs: "flex-start", md: "flex-end" } }}
             >
-              <Typography sx={{ color: "var(--muted-ink)", fontSize: "0.86rem" }}>
-                {price.label}
-              </Typography>
-              <Typography sx={{ color: "var(--ink)", fontSize: "0.88rem", fontWeight: 700 }}>
+              <Typography sx={{ color: "var(--ink)", fontSize: "0.95rem", fontWeight: 700, whiteSpace: "nowrap" }}>
                 {price.value}
               </Typography>
             </Box>
