@@ -91,7 +91,7 @@ export default function Services() {
               Additional rates.
             </Typography>
             <Typography sx={{ color: "var(--muted-ink)", lineHeight: 1.75, maxWidth: 430 }}>
-              {ADDITIONAL_PET_NOTE} The 60-minute upgrade and holiday fee each apply once per visit.
+              {ADDITIONAL_PET_NOTE} The holiday fee applies once per visit.
             </Typography>
           </Box>
 

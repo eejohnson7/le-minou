@@ -27,7 +27,7 @@ export const PUPPY_PRICES = [30, 60].map((durationMinutes) => ({
 }));
 
 export const formatServicePrice = (service) =>
-  `${service.price}/${service.durationMinutes} min`;
+  `${service.price} / ${service.durationMinutes} min`;
 
 export const servicesForPetType = (petType) =>
   SERVICES.filter(service => petType === "both" || service.petType === petType);
@@ -35,10 +35,9 @@ export const servicesForPetType = (petType) =>
 const serviceByLabel = (label) => SERVICES.find((service) => service.label === label);
 
 export const ADDITIONAL_RATES = [
-  { label: "60-minute upgrade", price: `+$${SIXTY_MINUTE_UPGRADE}/visit` },
-  { label: "Additional dog", price: "+$10/visit" },
-  { label: "Additional cat", price: "+$5/visit" },
-  { label: "Holidays", price: "+$5/visit" }
+  { label: "Additional dog", price: "+$10 / visit" },
+  { label: "Additional cat", price: "+$5 / visit" },
+  { label: "Holidays", price: "+$5 / visit" }
 ];
 
 export const ADDITIONAL_PET_NOTE = "Additional pets share the same visit.";
